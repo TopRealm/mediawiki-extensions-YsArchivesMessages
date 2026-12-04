@@ -1,6 +1,6 @@
 <?php
 
-namespace MediaWiki\Extension\WikimediaMessages\Tests\Structure;
+namespace MediaWiki\Extension\YsArchivesMessages\Tests\Structure;
 
 class BundleSizeTest extends \MediaWiki\Tests\Structure\BundleSizeTestBase {
 
